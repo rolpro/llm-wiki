@@ -1,6 +1,6 @@
 # LLMWiki — PAI Pack
 
-A PAI Pack that adds a persistent, compounding knowledge base to your Personal AI Infrastructure. Based on Andrej Karpathy's LLM Wiki pattern.
+A [PAI](https://github.com/danielmiessler/Personal_AI_Infrastructure) Pack that adds a persistent, compounding knowledge base to your Personal AI Infrastructure. Based on Andrej Karpathy's LLM Wiki pattern.
 
 Instead of re-deriving knowledge from raw documents on every query (RAG), LLMWiki compiles knowledge once into structured wiki pages that grow richer with every source and every question.
 
@@ -31,7 +31,7 @@ Three layers from Karpathy:
 Point your AI agent at this pack:
 
 ```
-"Install the LLMWiki pack from ~/Projects/PaiPacks/LLMWiki/"
+"Install the LLMWiki pack from https://github.com/rolpro/llm-wiki"
 ```
 
 Or follow `INSTALL.md` manually.
